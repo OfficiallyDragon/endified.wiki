@@ -1,1 +1,1 @@
-# Welcome to the endified wiki!
+# Welcome to the Endified wiki!
